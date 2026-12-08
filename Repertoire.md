@@ -8,18 +8,26 @@ Le panneau **RÉPERTOIRE DES ADRESSES** (bouton **RÉPERTOIRE**) liste les desti
 |---|---|
 | Sélectionner une destination | Son adresse est chargée : elle s'affiche sous la porte et sur le DHD |
 | **NUMÉROTER**, double-clic ou Entrée | Numérote l'adresse chargée |
-| **AJOUTER** | Crée une destination avec l'adresse actuellement saisie (DHD ou sélection) |
-| **MODIFIER** | Modifie le nom et la désignation de la destination sélectionnée ; l'adresse enregistrée est l'adresse chargée, éventuellement retouchée sur le DHD entre-temps |
+| **AJOUTER** | Crée une destination ; l'adresse part de celle saisie au DHD (ou de la sélection), modifiable au clavier de glyphes |
+| **MODIFIER** | Modifie le nom, la désignation et l'adresse de la destination sélectionnée |
 | **SUPPRIMER** | Le bouton devient **CONFIRMER** pendant 3 secondes : un second clic supprime |
-
-Pour changer l'adresse d'une destination : la sélectionner, passer sur **COMPOSER**, retoucher
-l'adresse au DHD, revenir au **RÉPERTOIRE** puis **MODIFIER**.
 
 ### Dialogue d'édition
 
 Champs **Nom** (obligatoire, 32 caractères) et **Désignation** (16 caractères). Tab passe d'un
 champ à l'autre, Entrée enregistre, Échap annule. L'écran principal continue de fonctionner
 derrière (une numérotation en cours n'est pas interrompue).
+
+L'adresse se saisit sur un **clavier de glyphes** : un clavier d'ordinateur dont les lettres ont
+été remplacées par les 39 constellations, en quatre rangées décalées.
+
+- Un clic sur une touche ajoute le glyphe à l'adresse affichée au-dessus du clavier.
+- Les glyphes déjà présents dans l'adresse sont allumés en ambre.
+- La large touche **ORIGINE** (point d'origine) termine l'adresse.
+- **RETOUR** retire le dernier glyphe, **VIDER** efface toute l'adresse.
+- Le nom du glyphe survolé s'affiche sous le clavier.
+- Un ajout interdit (doublon, adresse trop courte pour l'origine, adresse déjà terminée…) est
+  refusé avec son explication.
 
 Refus expliqués dans le dialogue : nom vide, adresse invalide (voir
 [Numérotation](Numerotation)), adresse déjà utilisée par une autre destination.
