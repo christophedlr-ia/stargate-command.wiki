@@ -32,6 +32,7 @@ Tous dérivent de `ui::Widget` (bornes, activé, visible, focus). `handleEvent` 
 | `TextField` | Saisie d'une ligne | Clic pour le focus, ← → Début Fin, Retour arrière, Suppr, Entrée, Échap |
 | `DhdWidget` | DHD virtuel, voir [Numérotation](Numerotation) | Clic, flèches, Espace, Entrée, Retour arrière, Échap |
 | `AddressDisplay` | 9 cases d'adresse : saisie, verrouillée, refusée | — |
+| `GlyphKeyboard` | Clavier de glyphes du dialogue d'édition, voir [Répertoire](Repertoire) | Clic |
 | `StatusBar` | Message avec niveau (`Info`, `Success`, `Warning`, `Error`), état, horloge | — |
 
 Helpers (`ui/Draw.hpp`) : `utf8()` pour les chaînes françaises, `chamferedRect`,
