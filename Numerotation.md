@@ -2,8 +2,8 @@
 
 ## Utilisation
 
-1. Cliquer sur **COMPOSER** : le panneau latéral affiche le DHD (le bouton devient
-   **DESTINATIONS** pour revenir à la liste).
+1. Cliquer sur **COMPOSER** : le panneau latéral affiche le DHD (**RÉPERTOIRE** revient à la
+   liste des destinations).
 2. Saisir les symboles sur le DHD, à la souris ou au clavier. Ils s'affichent dans les cases
    sous la porte.
 3. Terminer par le **point d'origine** (pyramide) : le bouton central s'allume.
@@ -56,9 +56,9 @@ ambre sous la porte.
 
 ## Réseau de portes (`dial/GateNetwork`)
 
-Données provisoires, en attendant le répertoire (F3) : l'adresse locale et 16 destinations
-(dont Atlantis, 8 symboles, et Destinée, 9 symboles). Une adresse valide absente du réseau
-mène à l'échec du dernier chevron.
+Réseau par défaut : l'adresse locale et 16 destinations (dont Atlantis, 8 symboles, et
+Destinée, 9 symboles). Il initialise le [Répertoire](Repertoire), qui est consulté en premier
+pour savoir si une porte répond. Une adresse absente des deux mène à l'échec du dernier chevron.
 
 Exemple pour tester, **Abydos** : Petit Cheval, Balance, Poisson austral, Couronne australe, Sextant,
 Baleine, Point d'origine.
