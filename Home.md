@@ -16,5 +16,6 @@ Tous les visuels sont générés par le code ; seule une police libre est charg�
 - [Télémétrie](Telemetrie) : énergie, température, stabilité, courbes
 - [Journal](Journal) : événements horodatés, filtres, export
 - [Audio](Audio) : sons synthétisés en code
+- [Paramètres](Parametres) : réglages et préférences
 - [Feuille de route](Feuille-de-route) : fonctionnalités prévues et état d'avancement
 - [Contribuer](Contribuer) : workflow Git, issues et conventions de commit
