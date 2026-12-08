@@ -1,0 +1,12 @@
+# Stargate Command
+
+Simulateur de gestion d'une porte des étoiles, écrit en C++20 avec SFML 3.1.
+Tous les visuels sont générés par le code ; seule une police libre est chargée depuis le disque.
+
+## Sommaire
+
+- [Compilation](Compilation) : prérequis et construction du projet
+- [Architecture](Architecture) : organisation du code, boucle principale, scènes
+- [Interface](Interface) : écran principal, thème et widgets
+- [Feuille de route](Feuille-de-route) : fonctionnalités prévues et état d'avancement
+- [Contribuer](Contribuer) : workflow Git, issues et conventions de commit
