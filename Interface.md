@@ -6,7 +6,7 @@
 |---|---|
 | En-tête | Titre, version |
 | Porte des étoiles | Rendu de la porte (voir [Porte des étoiles](Porte-des-etoiles)) et, dessous, les 9 cases de l'adresse saisie ou en cours de numérotation |
-| Commandes (3 colonnes) | Composer (affiche le DHD), Répertoire (affiche le répertoire), Journal (affiche le [Journal](Journal)), Diagnostic (affiche le [Diagnostic](Diagnostic)), Télémétrie (affiche la [Télémétrie](Telemetrie)), Paramètres, Quitter, Couper vortex, Fermer/Ouvrir l'iris |
+| Commandes (3 colonnes) | Composer (affiche le DHD), Répertoire (affiche le répertoire), Journal (affiche le [Journal](Journal)), Diagnostic (affiche le [Diagnostic](Diagnostic)), Télémétrie (affiche la [Télémétrie](Telemetrie)), Paramètres (affiche les [Paramètres](Parametres)), Quitter, Couper vortex, Fermer/Ouvrir l'iris |
 | Panneau latéral | [Répertoire](Repertoire) (recherche, liste, Numéroter, Ajouter, Modifier, Supprimer) **ou** composition manuelle (DHD, Effacer, Abandon) |
 | Barre de statut | Dernier message (coloré selon le niveau), état de la porte (au repos, numérotation, échec du verrouillage, ouverture du vortex, vortex établi, fermeture), heure locale |
 
@@ -36,3 +36,14 @@ Tous dérivent de `ui::Widget` (bornes, activé, visible, focus). `handleEvent` 
 
 Helpers (`ui/Draw.hpp`) : `utf8()` pour les chaînes françaises, `chamferedRect`,
 `drawFrame`, `drawText` (centrage vertical sur la hauteur des capitales), `textWidth`, `elide`.
+
+## Raccourcis clavier
+
+| Touche | Action |
+|---|---|
+| Échap | Interrompt une numérotation, ferme un vortex sortant, annule le dialogue d'édition |
+| M | Coupe ou rétablit le son |
+| F2 | Déclenche une activation entrante ([Vortex](Vortex)) |
+| F3 | Injecte une panne cachée ([Diagnostic](Diagnostic)) |
+| Flèches, Espace, Entrée, Retour arrière | DHD quand il a le focus ([Numérotation](Numerotation)) |
+| Tab, Entrée | Dialogue d'édition d'une destination ([Répertoire](Repertoire)) |
