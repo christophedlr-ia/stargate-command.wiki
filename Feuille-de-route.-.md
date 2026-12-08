@@ -11,6 +11,6 @@
 | F6 | Télémétrie : jauges et courbes | `feature/telemetrie` | ✅ Terminée |
 | F7 | Journal des événements et export | `feature/journal` | ✅ Terminée |
 | F8 | Audio synthétisé en code | `feature/audio` | ✅ Terminée |
-| F9 | Paramètres | `feature/parametres` | À faire |
+| F9 | Paramètres | `feature/parametres` | ✅ Terminée |
 
 Chaque feature correspond à un milestone Gitea regroupant ses issues.
