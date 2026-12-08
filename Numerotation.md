@@ -60,5 +60,5 @@ Données provisoires, en attendant le répertoire (F3) : l'adresse locale et 16 
 (dont Atlantis, 8 symboles, et Destinée, 9 symboles). Une adresse valide absente du réseau
 mène à l'échec du dernier chevron.
 
-Exemple pour tester, **Abydos** : Poisson austral, Balance, Capricorne, Scorpion, Sextant,
+Exemple pour tester, **Abydos** : Petit Cheval, Balance, Poisson austral, Couronne australe, Sextant,
 Baleine, Point d'origine.
