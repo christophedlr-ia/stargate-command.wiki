@@ -8,7 +8,7 @@
 | F3 | Répertoire d'adresses : liste, recherche, numérotation auto, édition | `feature/repertoire-adresses` | ✅ Terminée |
 | F4 | Gestion du vortex : états, minuterie 38 min, iris, arrivées | `feature/gestion-vortex` | ✅ Terminée |
 | F5 | Diagnostic : tests, pannes simulées, réparation | `feature/diagnostic` | ✅ Terminée |
-| F6 | Télémétrie : jauges et courbes | `feature/telemetrie` | À faire |
+| F6 | Télémétrie : jauges et courbes | `feature/telemetrie` | ✅ Terminée |
 | F7 | Journal des événements et export | `feature/journal` | À faire |
 | F8 | Audio synthétisé en code | `feature/audio` | À faire |
 | F9 | Paramètres | `feature/parametres` | À faire |
