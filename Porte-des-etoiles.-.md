@@ -65,15 +65,7 @@ plus lumineux.
 
 `open()`, `close()`, `forceClose()` (sans animation), `state()`, `isActive()`.
 
-## Démonstration temporaire
+## Pilotage
 
-En attendant la numérotation (F2), l'écran principal propose des raccourcis (cliquer
-d'abord sur la porte si le champ de recherche a le focus) :
-
-| Touche | Action |
-|---|---|
-| D | Numérote une adresse aléatoire de 7 symboles, puis ouvre le vortex |
-| C | Enclenche le prochain chevron éteint |
-| V | Ouvre ou ferme le vortex |
-| ← / → | Tourne l'anneau d'un glyphe |
-| R | Éteint les chevrons et coupe le vortex |
+La porte est pilotée par le séquenceur de numérotation : voir [Numérotation](Numerotation).
+`engageMaster()` enclenche le chevron maître sans rien verrouiller (échec de verrouillage).
