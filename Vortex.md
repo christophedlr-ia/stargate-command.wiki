@@ -10,6 +10,7 @@
 | Opening | OUVERTURE DU VORTEX | Formation de l'horizon (kawoosh) |
 | Connected | VORTEX SORTANT / VORTEX ENTRANT | Vortex établi |
 | Closing | FERMETURE | Dissipation de l'horizon |
+| Maintenance | MAINTENANCE | Diagnostic ou réparation en cours (voir [Diagnostic](Diagnostic)) |
 
 Chaque transition passe par le contrôleur, qui la notifie à l'interface.
 
