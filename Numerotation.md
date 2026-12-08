@@ -39,7 +39,7 @@ Le DHD reçoit le focus à l'ouverture du panneau, et quand on clique dessus.
 
 Les saisies refusées sont expliquées dans la barre de statut, et les cases clignotent en rouge.
 
-## Séquence (`dial/Dialer`)
+## Séquence (`control/GateController`)
 
 Pour chaque symbole : l'anneau tourne jusqu'au glyphe (le sens alterne à chaque symbole), le
 chevron maître s'enclenche, puis le chevron correspondant se verrouille et la case passe en
@@ -57,8 +57,8 @@ ambre sous la porte.
 ## Réseau de portes (`dial/GateNetwork`)
 
 Réseau par défaut : l'adresse locale et 16 destinations (dont Atlantis, 8 symboles, et
-Destinée, 9 symboles). Il initialise le [Répertoire](Repertoire), qui est consulté en premier
-pour savoir si une porte répond. Une adresse absente des deux mène à l'échec du dernier chevron.
+Destinée, 9 symboles). Il initialise le [Répertoire](Repertoire). Seules les portes de ce registre
+répondent ; une adresse absente mène à l'échec du dernier chevron (voir [Vortex](Vortex)).
 
 Exemple pour tester, **Abydos** : Petit Cheval, Balance, Poisson austral, Couronne australe, Sextant,
 Baleine, Point d'origine.
