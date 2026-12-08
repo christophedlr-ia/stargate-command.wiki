@@ -24,7 +24,7 @@ répertoire, c'est son nom qui s'affiche à la connexion.
 ## Durée de connexion
 
 Un vortex ne peut pas être maintenu plus de **38 minutes**. Le compte à rebours s'affiche en
-haut à gauche de la porte ; à zéro, le vortex se ferme. Le bouton **COUPER LE VORTEX** (ou
+haut à gauche de la porte ; à zéro, le vortex se ferme. Le bouton **COUPER VORTEX** (ou
 Échap) ferme un vortex sortant ou interrompt une numérotation.
 
 La variable d'environnement `SGC_TIME_SCALE` accélère les durées simulées (38 minutes,
