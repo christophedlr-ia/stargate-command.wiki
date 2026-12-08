@@ -8,8 +8,9 @@ src/main.cpp       Point d'entrée, gestion des erreurs fatales
 src/core/          Application, scènes, ressources
 src/gfx/           Helpers de maillage procédural (triangles, anneaux, halos)
 src/gate/          Rendu de la porte : glyphes, anneaux, chevrons, horizon des événements
-src/ui/            Thème, helpers de dessin, widgets
-src/scenes/        Écrans de l'application (et démo temporaire de la porte)
+src/dial/          Adresses, réseau de portes, séquenceur de numérotation
+src/ui/            Thème, helpers de dessin, widgets (dont DHD)
+src/scenes/        Écrans de l'application
 ```
 
 ## Application (`core/Application`)
@@ -46,6 +47,10 @@ depuis le haut, dans le sens horaire. Les parties statiques sont construites une
 ## Porte (`gate/`)
 
 Voir la page [Porte des étoiles](Porte-des-etoiles).
+
+## Numérotation (`dial/`)
+
+Voir la page [Numérotation](Numerotation).
 
 ## Interface (`ui/`)
 
