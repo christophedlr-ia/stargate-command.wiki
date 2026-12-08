@@ -11,5 +11,6 @@ Tous les visuels sont générés par le code ; seule une police libre est charg�
 - [Porte des étoiles](Porte-des-etoiles) : rendu de la porte, chevrons, rotation, vortex
 - [Numérotation](Numerotation) : DHD, règles d'adresse, séquence de numérotation
 - [Répertoire](Repertoire) : destinations, recherche, édition, sauvegarde
+- [Vortex](Vortex) : états, 38 minutes, iris, activations entrantes
 - [Feuille de route](Feuille-de-route) : fonctionnalités prévues et état d'avancement
 - [Contribuer](Contribuer) : workflow Git, issues et conventions de commit
