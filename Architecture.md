@@ -6,7 +6,7 @@
 assets/fonts/      Police Share Tech Mono (OFL) et sa licence
 src/main.cpp       Point d'entrée, gestion des erreurs fatales
 src/core/          Application, scènes, ressources, utilitaires texte (recherche sans accents),
-                   journal des événements
+                   journal des événements, préférences, dossier de données
 src/gfx/           Helpers de maillage procédural (triangles, anneaux, halos)
 src/gate/          Rendu de la porte : glyphes, anneaux, chevrons, horizon des événements
 src/audio/         Synthèse sonore et lecture des sons de la porte
