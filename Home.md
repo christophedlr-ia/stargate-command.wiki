@@ -12,5 +12,6 @@ Tous les visuels sont générés par le code ; seule une police libre est charg�
 - [Numérotation](Numerotation) : DHD, règles d'adresse, séquence de numérotation
 - [Répertoire](Repertoire) : destinations, recherche, édition, sauvegarde
 - [Vortex](Vortex) : états, 38 minutes, iris, activations entrantes
+- [Diagnostic](Diagnostic) : tests de la porte, pannes simulées, réparation
 - [Feuille de route](Feuille-de-route) : fonctionnalités prévues et état d'avancement
 - [Contribuer](Contribuer) : workflow Git, issues et conventions de commit
