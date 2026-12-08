@@ -8,5 +8,6 @@ Tous les visuels sont générés par le code ; seule une police libre est charg�
 - [Compilation](Compilation) : prérequis et construction du projet
 - [Architecture](Architecture) : organisation du code, boucle principale, scènes
 - [Interface](Interface) : écran principal, thème et widgets
+- [Porte des étoiles](Porte-des-etoiles) : rendu de la porte, chevrons, rotation, vortex
 - [Feuille de route](Feuille-de-route) : fonctionnalités prévues et état d'avancement
 - [Contribuer](Contribuer) : workflow Git, issues et conventions de commit
