@@ -47,6 +47,5 @@ revient à ce répertoire initial.
 
 ## Connexion
 
-Une adresse du répertoire est toujours joignable : le séquenceur cherche d'abord la porte dans
-le répertoire, puis dans le réseau par défaut. Une adresse absente des deux mène à l'échec du
-dernier chevron.
+Le répertoire ne rend pas une adresse joignable : seules les portes du registre interne
+répondent (voir [Vortex](Vortex)). Il fournit seulement le nom affiché à la connexion.
