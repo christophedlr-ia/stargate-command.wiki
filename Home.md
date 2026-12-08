@@ -14,5 +14,6 @@ Tous les visuels sont générés par le code ; seule une police libre est charg�
 - [Vortex](Vortex) : états, 38 minutes, iris, activations entrantes
 - [Diagnostic](Diagnostic) : tests de la porte, pannes simulées, réparation
 - [Télémétrie](Telemetrie) : énergie, température, stabilité, courbes
+- [Journal](Journal) : événements horodatés, filtres, export
 - [Feuille de route](Feuille-de-route) : fonctionnalités prévues et état d'avancement
 - [Contribuer](Contribuer) : workflow Git, issues et conventions de commit
