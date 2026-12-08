@@ -5,10 +5,10 @@
 | Zone | Contenu |
 |---|---|
 | En-tête | Titre, version |
-| Porte des étoiles | Zone de rendu de la porte (réticule animé en attendant la F1) |
+| Porte des étoiles | Rendu de la porte (voir [Porte des étoiles](Porte-des-etoiles)) et rappel des raccourcis de démonstration |
 | Commandes | Composer, Répertoire, Diagnostic, Télémétrie, Paramètres, Quitter |
 | Destinations | Champ de recherche et liste des destinations (données provisoires) |
-| Barre de statut | Dernier message (coloré selon le niveau), état de la porte, heure locale |
+| Barre de statut | Dernier message (coloré selon le niveau), état de la porte (au repos, numérotation, vortex établi, fermeture), heure locale |
 
 Les boutons des modules non encore développés affichent un avertissement dans la barre
 de statut. La recherche filtre déjà la liste provisoire (nom ou désignation, sans tenir
