@@ -8,7 +8,8 @@ src/main.cpp       Point d'entrée, gestion des erreurs fatales
 src/core/          Application, scènes, ressources, utilitaires texte (recherche sans accents)
 src/gfx/           Helpers de maillage procédural (triangles, anneaux, halos)
 src/gate/          Rendu de la porte : glyphes, anneaux, chevrons, horizon des événements
-src/dial/          Adresses, réseau de portes, répertoire, séquenceur de numérotation
+src/control/       Contrôleur de porte (états, numérotation, vortex, activations entrantes)
+src/dial/          Adresses, réseau de portes, répertoire
 src/ui/            Thème, helpers de dessin, widgets (dont DHD)
 src/scenes/        Écrans de l'application et dialogue d'édition des destinations
 ```
