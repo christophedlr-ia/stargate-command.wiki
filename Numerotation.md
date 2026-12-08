@@ -41,7 +41,8 @@ Les saisies refusées sont expliquées dans la barre de statut, et les cases cli
 
 ## Séquence (`control/GateController`)
 
-Pour chaque symbole : l'anneau tourne jusqu'au glyphe (le sens alterne à chaque symbole), le
+Pour chaque symbole : l'anneau tourne jusqu'au glyphe (le sens alterne à chaque symbole) et marque
+une pause de 1,2 s à l'arrêt, le
 chevron maître s'enclenche, puis le chevron correspondant se verrouille et la case passe en
 ambre sous la porte.
 
