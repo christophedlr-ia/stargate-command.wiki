@@ -6,8 +6,10 @@
 assets/fonts/      Police Share Tech Mono (OFL) et sa licence
 src/main.cpp       Point d'entrée, gestion des erreurs fatales
 src/core/          Application, scènes, ressources
+src/gfx/           Helpers de maillage procédural (triangles, anneaux, halos)
+src/gate/          Rendu de la porte : glyphes, anneaux, chevrons, horizon des événements
 src/ui/            Thème, helpers de dessin, widgets
-src/scenes/        Écrans de l'application
+src/scenes/        Écrans de l'application (et démo temporaire de la porte)
 ```
 
 ## Application (`core/Application`)
@@ -33,6 +35,17 @@ src/scenes/        Écrans de l'application
 
 Localise le dossier `assets/` et charge la police. Une erreur de chargement lève une
 exception, affichée sur la sortie d'erreur par `main`.
+
+## Rendu procédural (`gfx/Mesh`)
+
+Fonctions qui ajoutent des triangles à un `sf::VertexArray` : segment épais, disque,
+anneau coloré par sommet, halo dégradé (dessiné en mélange additif). Les angles sont mesurés
+depuis le haut, dans le sens horaire. Les parties statiques sont construites une seule fois
+(au changement de taille), les parties animées à chaque image.
+
+## Porte (`gate/`)
+
+Voir la page [Porte des étoiles](Porte-des-etoiles).
 
 ## Interface (`ui/`)
 
