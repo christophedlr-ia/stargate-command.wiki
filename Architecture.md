@@ -5,12 +5,12 @@
 ```
 assets/fonts/      Police Share Tech Mono (OFL) et sa licence
 src/main.cpp       Point d'entrée, gestion des erreurs fatales
-src/core/          Application, scènes, ressources
+src/core/          Application, scènes, ressources, utilitaires texte (recherche sans accents)
 src/gfx/           Helpers de maillage procédural (triangles, anneaux, halos)
 src/gate/          Rendu de la porte : glyphes, anneaux, chevrons, horizon des événements
-src/dial/          Adresses, réseau de portes, séquenceur de numérotation
+src/dial/          Adresses, réseau de portes, répertoire, séquenceur de numérotation
 src/ui/            Thème, helpers de dessin, widgets (dont DHD)
-src/scenes/        Écrans de l'application
+src/scenes/        Écrans de l'application et dialogue d'édition des destinations
 ```
 
 ## Application (`core/Application`)
@@ -50,7 +50,7 @@ Voir la page [Porte des étoiles](Porte-des-etoiles).
 
 ## Numérotation (`dial/`)
 
-Voir la page [Numérotation](Numerotation).
+Voir les pages [Numérotation](Numerotation) et [Répertoire](Repertoire).
 
 ## Interface (`ui/`)
 
