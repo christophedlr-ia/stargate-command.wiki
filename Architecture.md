@@ -9,6 +9,7 @@ src/core/          Application, scènes, ressources, utilitaires texte (recherch
                    journal des événements
 src/gfx/           Helpers de maillage procédural (triangles, anneaux, halos)
 src/gate/          Rendu de la porte : glyphes, anneaux, chevrons, horizon des événements
+src/audio/         Synthèse sonore et lecture des sons de la porte
 src/control/       Contrôleur de porte (états, numérotation, vortex, activations entrantes),
                    sous-systèmes et pannes, programme de diagnostic, télémétrie
 src/dial/          Adresses, réseau de portes, répertoire
