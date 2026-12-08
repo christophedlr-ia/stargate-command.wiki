@@ -6,7 +6,7 @@
 |---|---|
 | En-tête | Titre, version |
 | Porte des étoiles | Rendu de la porte (voir [Porte des étoiles](Porte-des-etoiles)) et, dessous, les 9 cases de l'adresse saisie ou en cours de numérotation |
-| Commandes | Composer (affiche le DHD), Répertoire (affiche le répertoire), Diagnostic (affiche le [Diagnostic](Diagnostic)), Télémétrie, Paramètres, Quitter, Couper le vortex, Fermer/Ouvrir l'iris |
+| Commandes | Composer (affiche le DHD), Répertoire (affiche le répertoire), Diagnostic (affiche le [Diagnostic](Diagnostic)), Télémétrie (affiche la [Télémétrie](Telemetrie)), Paramètres, Quitter, Couper le vortex, Fermer/Ouvrir l'iris |
 | Panneau latéral | [Répertoire](Repertoire) (recherche, liste, Numéroter, Ajouter, Modifier, Supprimer) **ou** composition manuelle (DHD, Effacer, Abandon) |
 | Barre de statut | Dernier message (coloré selon le niveau), état de la porte (au repos, numérotation, échec du verrouillage, ouverture du vortex, vortex établi, fermeture), heure locale |
 
