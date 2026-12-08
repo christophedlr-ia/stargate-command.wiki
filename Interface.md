@@ -6,13 +6,12 @@
 |---|---|
 | En-tête | Titre, version |
 | Porte des étoiles | Rendu de la porte (voir [Porte des étoiles](Porte-des-etoiles)) et, dessous, les 9 cases de l'adresse saisie ou en cours de numérotation |
-| Commandes | Composer (bascule entre DHD et destinations), Répertoire, Diagnostic, Télémétrie, Paramètres, Quitter |
-| Panneau latéral | Destinations (recherche et liste, données provisoires) **ou** composition manuelle (DHD, Effacer, Abandon) |
+| Commandes | Composer (affiche le DHD), Répertoire (affiche le répertoire), Diagnostic, Télémétrie, Paramètres, Quitter |
+| Panneau latéral | [Répertoire](Repertoire) (recherche, liste, Numéroter, Ajouter, Modifier, Supprimer) **ou** composition manuelle (DHD, Effacer, Abandon) |
 | Barre de statut | Dernier message (coloré selon le niveau), état de la porte (au repos, numérotation, échec du verrouillage, ouverture du vortex, vortex établi, fermeture), heure locale |
 
 Les boutons des modules non encore développés affichent un avertissement dans la barre
-de statut. La recherche filtre déjà la liste provisoire (nom ou désignation, sans tenir
-compte de la casse).
+de statut. La recherche est décrite dans la page [Répertoire](Repertoire).
 
 ## Thème (`ui/Theme.hpp`)
 
