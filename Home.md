@@ -12,6 +12,7 @@ Tous les visuels sont générés par le code ; seule une police libre est charg�
 - [Numérotation](Numerotation) : DHD, règles d'adresse, séquence de numérotation
 - [Répertoire](Repertoire) : destinations, recherche, édition, sauvegarde
 - [Vortex](Vortex) : états, 38 minutes, iris, activations entrantes
+- [Énergie](Energie) : alimentation, incidents électriques, iris manuel
 - [Diagnostic](Diagnostic) : tests de la porte, pannes simulées, réparation
 - [Télémétrie](Telemetrie) : énergie, température, stabilité, courbes
 - [Journal](Journal) : événements horodatés, filtres, export

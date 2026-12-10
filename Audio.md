@@ -34,6 +34,8 @@ saturation douce arrondit les crêtes.
 | Impact sur l'iris | Voyageurs arrêtés par l'iris fermé (voir [Vortex](Vortex)) |
 | Klaxon (boucle) | Activation entrante, jusqu'à l'établissement du vortex |
 | Touche du DHD | Symbole saisi, bouton central |
+| Disjoncteur | Perte ou retour du courant ([Énergie](Energie)) |
+| Générateur (boucle) | Générateur au naquadah démarré |
 | Buzz d'erreur | Saisie refusée |
 
 ## Lecture (`audio/AudioEngine`, `audio/GateSounds`)

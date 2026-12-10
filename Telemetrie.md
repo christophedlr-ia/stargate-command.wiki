@@ -17,17 +17,19 @@ Chaque mesure suit une valeur cible selon l'état de la porte, avec un temps de 
 | Situation | Énergie | Température | Stabilité |
 |---|---|---|---|
 | Au repos | 2 % | 22 °C | 0 % |
-| Numérotation sortante | 18 % + 8 % par chevron | 32 °C + 2 °C par chevron | 0 % |
+| Numérotation sortante | 18 % + 6 % par chevron | 32 °C + 2 °C par chevron | 0 % |
 | Activation entrante | faible (alimentée par l'autre porte) | modérée | |
 | Ouverture sortante (kawoosh) | 100 % | 70 °C | 70 % |
-| Vortex sortant | 72 % | 62 °C | 98 % |
+| Vortex sortant | 60 % | 62 °C | 98 % |
 | Vortex entrant | 12 % | 45 °C | 98 % |
 | Maintenance | 12 % | 30 °C | 0 % |
 
 - Pendant les 5 dernières minutes d'un vortex, la stabilité baisse jusqu'à 63 %.
+- L'énergie affichée est celle réellement fournie à la porte (voir [Énergie](Energie)) ; un
+  vortex sous-alimenté perd sa stabilité.
 - Les vérins de l'iris ajoutent 4 % d'énergie pendant qu'il bouge.
-- Une panne d'alimentation (voir [Diagnostic](Diagnostic)) plafonne l'énergie à 45 %,
-  chauffe le générateur de 18 °C, réduit la stabilité de 25 points et rend les mesures erratiques.
+- Une panne d'alimentation (voir [Diagnostic](Diagnostic)) chauffe le
+  transformateur de 18 °C, réduit la stabilité de 25 points et rend les mesures erratiques.
 
 ## Affichage
 

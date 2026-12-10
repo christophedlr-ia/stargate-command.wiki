@@ -13,6 +13,7 @@ Chaque message de la barre d'état est aussi enregistré dans le journal, avec :
 | Module | Exemples |
 |---|---|
 | PORTE | Chevrons, vortex, iris, activations entrantes, codes d'identification |
+| ÉNERGIE | Incidents électriques, générateur, condensateurs |
 | DIAGNOSTIC | Tests, défauts trouvés, réparations |
 | RÉPERTOIRE | Choix, ajout, modification, suppression de destinations |
 | JOURNAL | Export |

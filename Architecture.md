@@ -11,7 +11,8 @@ src/gfx/           Helpers de maillage procédural (triangles, anneaux, halos)
 src/gate/          Rendu de la porte : glyphes, anneaux, chevrons, horizon des événements
 src/audio/         Synthèse sonore et lecture des sons de la porte
 src/control/       Contrôleur de porte (états, numérotation, vortex, activations entrantes),
-                   sous-systèmes et pannes, programme de diagnostic, télémétrie
+                   sous-systèmes et pannes, programme de diagnostic, télémétrie,
+                   alimentation électrique
 src/dial/          Adresses, réseau de portes, répertoire
 src/ui/            Thème, helpers de dessin, widgets (dont DHD)
 src/scenes/        Écrans de l'application et dialogue d'édition des destinations

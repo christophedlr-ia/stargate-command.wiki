@@ -35,14 +35,15 @@ ramène les 38 minutes à 38 secondes.
 
 Le bouton **FERMER L'IRIS / OUVRIR L'IRIS** manœuvre l'iris en titane (20 lames, 1,4 s). Il
 est dessiné par-dessus l'horizon des événements. Rien ne passe tant qu'il n'est pas
-**entièrement** fermé.
+**entièrement** fermé. Sans courant, il reste bloqué et se manœuvre à la main (voir
+[Énergie](Energie)).
 
 ## Activations entrantes
 
 Une activation non programmée survient au hasard toutes les 3 à 8 minutes de repos (accéléré
 par `SGC_TIME_SCALE`). La touche **F2** en déclenche une immédiatement.
 
-1. L'iris se ferme automatiquement.
+1. L'iris se ferme automatiquement (s'il y a du courant).
 2. Les chevrons se verrouillent sans rotation de l'anneau ; l'origine reste inconnue.
 3. 4 s après l'ouverture : réception du code d'identification.
    - Code connu : SG-1 (2-7-0-4), SG-3 (5-1-9-3), SG-7 (8-6-2-5), Tok'ra (3-4-0-8)
