@@ -2,8 +2,8 @@
 
 ## Utilisation
 
-1. Cliquer sur **COMPOSER** : le panneau latéral affiche le DHD (**RÉPERTOIRE** revient à la
-   liste des destinations).
+1. Cliquer sur **COMPOSER** : le panneau latéral affiche le DHD. Le
+   [Répertoire](Repertoire) peut aussi y charger l'adresse d'une destination connue.
 2. Saisir les symboles sur le DHD, à la souris ou au clavier. Ils s'affichent dans les cases
    sous la porte.
 3. Terminer par le **point d'origine** (pyramide) : le bouton central s'allume.

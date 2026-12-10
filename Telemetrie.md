@@ -1,6 +1,6 @@
 # Télémétrie
 
-Le bouton **TÉLÉMÉTRIE** affiche le panneau de télémétrie à la place du répertoire. Les mesures
+Le bouton **TÉLÉMÉTRIE** affiche le panneau de télémétrie à la place du DHD. Les mesures
 sont calculées en permanence, même panneau fermé.
 
 ## Mesures (`control/Telemetry`)

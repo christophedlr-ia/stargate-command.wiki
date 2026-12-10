@@ -1,6 +1,6 @@
 # Journal des événements
 
-Le bouton **JOURNAL** affiche le panneau « JOURNAL DES ÉVÉNEMENTS » à la place du répertoire.
+Le bouton **JOURNAL** affiche le panneau « JOURNAL DES ÉVÉNEMENTS » à la place du DHD.
 
 ## Contenu (`core/EventLog`)
 
@@ -14,7 +14,7 @@ Chaque message de la barre d'état est aussi enregistré dans le journal, avec :
 |---|---|
 | PORTE | Chevrons, vortex, iris, activations entrantes, codes d'identification |
 | DIAGNOSTIC | Tests, défauts trouvés, réparations |
-| RÉPERTOIRE | Sélection, ajout, modification, suppression de destinations |
+| RÉPERTOIRE | Choix, ajout, modification, suppression de destinations |
 | JOURNAL | Export |
 | SYSTÈME | Démarrage, saisie au DHD, pannes injectées (F3) |
 

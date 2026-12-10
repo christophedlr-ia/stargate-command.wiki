@@ -1,7 +1,7 @@
 # Diagnostic de la porte
 
-Le bouton **DIAGNOSTIC** affiche le panneau « DIAGNOSTIC DE LA PORTE » à la place du répertoire
-ou du DHD.
+Le bouton **DIAGNOSTIC** affiche le panneau « DIAGNOSTIC DE LA PORTE » à la place
+du DHD.
 
 ## Pannes simulées (`control/GateSystems`)
 
